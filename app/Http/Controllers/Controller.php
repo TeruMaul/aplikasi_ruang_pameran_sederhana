@@ -6,6 +6,3 @@ abstract class Controller
 {
     //
 }
-
-
-//php
